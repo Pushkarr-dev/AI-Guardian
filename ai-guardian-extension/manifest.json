@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "AI Guardian Security Assistant",
+  "version": "2.0",
+  "description": "AI-powered real-time cybersecurity assistant — Gmail, WhatsApp & QR protection",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "https://mail.google.com/*",
+    "https://web.whatsapp.com/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://web.whatsapp.com/*",
+        "<all_urls>"
+      ],
+      "js": ["jsqr.js", "content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["jsqr.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

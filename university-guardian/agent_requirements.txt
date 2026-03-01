@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+requests
+psutil
+watchdog
+plyer
+pywin32
+wmi

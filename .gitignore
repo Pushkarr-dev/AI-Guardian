@@ -1,0 +1,26 @@
+# Environment variables - NEVER upload these (contains your API keys!)
+.env
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Node.js dependencies (too large, not needed on GitHub)
+node_modules/
+npm-debug.log*
+
+# Vite build output
+dist/
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
